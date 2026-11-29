@@ -136,6 +136,7 @@
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Pawan8010/leetcode_practice/tree/master/0009-palindrome-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Pawan8010/leetcode_practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Pawan8010/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Pawan8010/leetcode_practice/tree/master/0509-fibonacci-number) |
