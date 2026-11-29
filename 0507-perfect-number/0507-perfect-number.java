@@ -1,7 +1,7 @@
 class Solution {
     public boolean checkPerfectNumber(int num) {
         // taking iut all divisor
-         if (num <= 1) return false;
+        //  if (num <= 1) return false;
 
         int div=0;
         for(int i=1;i<=Math.sqrt(num);i++){
