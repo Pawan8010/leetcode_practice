@@ -139,6 +139,7 @@
 | [0009-palindrome-number](https://github.com/Pawan8010/leetcode_practice/tree/master/0009-palindrome-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Pawan8010/leetcode_practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Pawan8010/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0507-perfect-number](https://github.com/Pawan8010/leetcode_practice/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Pawan8010/leetcode_practice/tree/master/0509-fibonacci-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Pawan8010/leetcode_practice/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1903-largest-odd-number-in-string](https://github.com/Pawan8010/leetcode_practice/tree/master/1903-largest-odd-number-in-string) |
