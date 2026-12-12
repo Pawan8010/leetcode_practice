@@ -11,29 +11,23 @@
  */
 public class Solution {
     public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
-         HashSet<ListNode>set=new HashSet<>();
-        ListNode t1=headA;
-        ListNode t2=headB;
-        // while(t1!=t2){
-    //         t1=(t1!=null)?t1.next:headA;
-    //         t2=(t2!=null)?t2.next:headB;
-    //     }
-    //     return t1;
-        while(t1!=null){
-            set.add(t1);
-            t1=t1.next;
+        HashSet<ListNode>set=new HashSet<>();
+        ListNode temp=headA;
+        while(temp!=null){
+            set.add(temp);
+            temp=temp.next;
         }
-
-         while(t2!=null){
-            if(set.contains(t2)){
-                return t2;
+       ListNode tem=headB;
+       ListNode intersect=null;
+        while(tem!=null){
+            if(set.contains(tem)){
+                intersect=tem;
+                break;
             }
-            t2=t2.next;
+            set.add(tem);
+            tem=tem.next;
         }
-
-       return null;
-
-
-
+        return intersect;
+        
     }
 }
