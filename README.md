@@ -12,6 +12,7 @@
 | [0040-combination-sum-ii](https://github.com/Pawan8010/leetcode_practice/tree/master/0040-combination-sum-ii) |
 | [0053-maximum-subarray](https://github.com/Pawan8010/leetcode_practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Pawan8010/leetcode_practice/tree/master/0054-spiral-matrix) |
+| [0075-sort-colors](https://github.com/Pawan8010/leetcode_practice/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Pawan8010/leetcode_practice/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Pawan8010/leetcode_practice/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Pawan8010/leetcode_practice/tree/master/0118-pascals-triangle) |
@@ -46,6 +47,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pawan8010/leetcode_practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Pawan8010/leetcode_practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/Pawan8010/leetcode_practice/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/Pawan8010/leetcode_practice/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Pawan8010/leetcode_practice/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/Pawan8010/leetcode_practice/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Pawan8010/leetcode_practice/tree/master/0125-valid-palindrome) |
@@ -66,6 +68,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Pawan8010/leetcode_practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Pawan8010/leetcode_practice/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/Pawan8010/leetcode_practice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Pawan8010/leetcode_practice/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Pawan8010/leetcode_practice/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Pawan8010/leetcode_practice/tree/master/0169-majority-element) |
@@ -326,4 +329,12 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Pawan8010/leetcode_practice/tree/master/0215-kth-largest-element-in-an-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Pawan8010/leetcode_practice/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Pawan8010/leetcode_practice/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
