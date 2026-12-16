@@ -10,6 +10,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pawan8010/leetcode_practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/Pawan8010/leetcode_practice/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Pawan8010/leetcode_practice/tree/master/0040-combination-sum-ii) |
+| [0048-rotate-image](https://github.com/Pawan8010/leetcode_practice/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Pawan8010/leetcode_practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Pawan8010/leetcode_practice/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Pawan8010/leetcode_practice/tree/master/0075-sort-colors) |
@@ -150,6 +151,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Pawan8010/leetcode_practice/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/Pawan8010/leetcode_practice/tree/master/0048-rotate-image) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Pawan8010/leetcode_practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Pawan8010/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/Pawan8010/leetcode_practice/tree/master/0507-perfect-number) |
@@ -261,6 +263,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Pawan8010/leetcode_practice/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Pawan8010/leetcode_practice/tree/master/0054-spiral-matrix) |
 | [0200-number-of-islands](https://github.com/Pawan8010/leetcode_practice/tree/master/0200-number-of-islands) |
 ## Bit Manipulation
