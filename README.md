@@ -337,4 +337,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Pawan8010/leetcode_practice/tree/master/0075-sort-colors) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/Pawan8010/leetcode_practice/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
