@@ -1,43 +1,39 @@
 class Solution {
     public List<Integer> spiralOrder(int[][] matrix) {
-        List<Integer> result = new ArrayList<>();
+        ArrayList<Integer>ans=new ArrayList<>();
+        
+        int top=0;
+        int bottom=matrix.length-1;
 
-        int startrow = 0;
-        int startcol = 0;
-        int endrow = matrix.length - 1;
-        int endcol = matrix[0].length - 1;
+        int left=0;
+        int right=matrix[0].length-1;
 
-        while (startrow <= endrow && startcol <= endcol) {
-            // Traverse Top Row (Left to Right)
-            for (int j = startcol; j <= endcol; j++) {
-                result.add(matrix[startrow][j]);
+        while(top<=bottom && left<=right){
+
+            for(int i=left;i<=right;i++){
+                ans.add(matrix[top][i]);
             }
+            top++;
 
-            // Traverse Right Column (Top to Bottom)
-            for (int i = startrow + 1; i <= endrow; i++) {
-                result.add(matrix[i][endcol]);
+            for(int i=top;i<=bottom;i++){
+                ans.add(matrix[i][right]);
             }
+            right--;
 
-            // Traverse Bottom Row (Right to Left), only if more than 1 row
-            if (startrow < endrow) {
-                for (int j = endcol - 1; j >= startcol; j--) {
-                    result.add(matrix[endrow][j]);
+            if(top<=bottom){
+                for(int i=right;i>=left;i--){
+                    ans.add(matrix[bottom][i]);
                 }
+                bottom--;
             }
 
-            // Traverse Left Column (Bottom to Top), only if more than 1 column
-            if (startcol < endcol) {
-                for (int i = endrow - 1; i > startrow; i--) {
-                    result.add(matrix[i][startcol]);
+            if(left<=right){
+                for(int i=bottom;i>=top;i--){
+                    ans.add(matrix[i][left]);
                 }
+                left++;
             }
-
-            startrow++;
-            endrow--;
-            startcol++;
-            endcol--;
         }
-
-        return result;
+        return ans;
     }
 }
