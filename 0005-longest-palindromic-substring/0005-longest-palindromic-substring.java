@@ -5,39 +5,24 @@ class Solution {
             i++;
             j--;
         }
-        return true;
+       return true;
+      
     }
     public String longestPalindrome(String s) {
-    // StringBuilder sb=new StringBuilder(s);
-    // String rev=sb.reverse().toString();
+ if (s == null || s.length() == 0) return "";  
+ String res = s.substring(0, 1);
    
-    String res="";
-    // int left=0;
-    // int right=s.length()-1;
-    // while(left<right){
-    //     if(s.charAt(left)!=s.charAt(right)){
-    //         left++;
-    //         right--;
-    //     }
-    //     res+=s.charAt()
-    // }
-    // if(s.length()==2){
-    //     res+=s.charAt(0);
-    // }
-    // else{
 
-    
-    for(int i=0;i<s.length();i++){
-      for(int j=i;j<s.length();j++){
-        if(func(s,i,j)==true){
-            if(j-i+1>res.length()){
-                res=s.substring(i,j+1);
+        for(int i=0;i<s.length();i++){
+            for(int j=i+1;j<s.length();j++){
+                if(func(s,i,j)==true){
+                    if(j-i+1>res.length()){
+                        res=s.substring(i,j+1);
+                    }
+                }
             }
         }
-      }
-        
-     }
-    // }
-    return res;
+        return res;
+   
     }
 }
